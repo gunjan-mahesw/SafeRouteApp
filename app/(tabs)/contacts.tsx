@@ -1,3 +1,4 @@
+// app/(tabs)/contacts.tsx
 import React from 'react';
 import { SafeAreaView, StyleSheet } from 'react-native';
 import ContactScreen from '../../screens/ContactScreen';

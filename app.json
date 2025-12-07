@@ -32,7 +32,9 @@
         "ACCESS_FINE_LOCATION",
         "ACCESS_COARSE_LOCATION",
         "READ_SMS",
-        "SEND_SMS"
+        "SEND_SMS",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
       ],
       "config": {
         "googleMaps": {
@@ -50,6 +52,12 @@
           "locationAlwaysAndWhenInUsePermission": "Allow SafeRoute to use your location for safety features."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8b20aeee-ab13-4321-b632-fb07ffb3f14c"
+      }
+    },
+    "owner": "gunjan_mahesh"
   }
 }
